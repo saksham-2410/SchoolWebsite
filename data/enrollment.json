@@ -66,10 +66,11 @@
     },
     {
       "type": "row",
+      "session": "",
       "class": "XI",
       "stream": "Commerce",
-      "boys": "22",
-      "girls": "26"
+      "boys": "12",
+      "girls": "14"
     },
     {
       "type": "row",
