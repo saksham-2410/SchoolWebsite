@@ -74,10 +74,11 @@
     },
     {
       "type": "row",
+      "session": "",
       "class": "XII",
       "stream": "Science",
-      "boys": "36",
-      "girls": "44"
+      "boys": "19",
+      "girls": "28"
     },
     {
       "type": "row",
