@@ -34,10 +34,11 @@
     },
     {
       "type": "row",
+      "session": "",
       "class": "IX",
       "stream": "—",
-      "boys": "64",
-      "girls": "68"
+      "boys": "71",
+      "girls": "89"
     },
     {
       "type": "row",
