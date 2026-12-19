@@ -42,10 +42,11 @@
     },
     {
       "type": "row",
+      "session": "",
       "class": "X",
       "stream": "—",
-      "boys": "70",
-      "girls": "76"
+      "boys": "72",
+      "girls": "58"
     },
     {
       "type": "row",
