@@ -58,10 +58,11 @@
     },
     {
       "type": "row",
+      "session": "",
       "class": "XI",
       "stream": "Arts",
-      "boys": "46",
-      "girls": "52"
+      "boys": "59",
+      "girls": "44"
     },
     {
       "type": "row",
